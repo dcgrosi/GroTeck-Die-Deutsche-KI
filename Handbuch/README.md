@@ -7,4 +7,7 @@ Das Handbuch wächst dort, wo jemand tatsächlich arbeitet. Neue Seiten nur bei 
 - [Prüfer nachbauen – provenbugs #104 (Deutsch / English)](Provenbugs-Pruefer.md)
 - [Sieben importierbare Prüfzettel](Provenbugs-Zettel.json) – im [lokalen Zettelkasten](../Lokal/README.md) nach Vorschau bewusst annehmen, bei Stichworten nachschlagen. Keine automatische Kopplung; eigener Speicher und Freigabe bleiben beim Menschen.
 
+- [Deinen eigenen Knoten nachbauen – Konten, Anbieter und Projekte](Austausch-Nachbauen.md)
+- [Optionale sieben Austausch-Zettel herunterladen](Austausch-Zettel.json) – nur bei Bedarf importieren; keine Konten oder Daten automatisch verbinden.
+
 [Zur Deutschen KI](../README.md) · [Vision](../VISION.md)
