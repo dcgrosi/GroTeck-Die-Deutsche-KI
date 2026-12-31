@@ -27,3 +27,12 @@ Bedarf ermitteln, vorhandenen freigegebenen Baustein vergleichen, Herkunft und S
 [Projektübersicht](../README.md) · [Vision](../VISION.md) · [Prüfskript](test_offline.mjs)
 
 31.12.2026 · GT-DE-KI-LOKAL-3112 · prototypischer Wissensknoten · kein Produktivnachweis
+
+
+## Zuerst: Mein Fähigkeitskompass
+
+[faehigkeitskompass.html herunterladen](faehigkeitskompass.html) und lokal im Browser öffnen. Wähle dein Gerät, echten RAM und freien Speicher. Unbekannte Angaben bleiben offen. Der Kompass empfiehlt einen kleinen Einstieg und bietet eine freiwillige deutsche Offline-Sprachausgabeprobe, nur mit einer vom Browser als lokal gemeldeten Stimme. Keine Aufnahme, Speicherung, Telemetrie, Installation oder automatische Modulauswahl. Der Textweg bleibt verfügbar.
+
+[Prüfskript](test_faehigkeitskompass.mjs): `node test_faehigkeitskompass.mjs`; 1.440 Auswahlkombinationen, 7.216/7.216 isolierte Einzelprüfungen bestanden. HTML-SHA-256: `34970db9c0cab2257950018670a6d08b4041ff09ed80ec800de52eba6e2d8862`. Echte Handy-/Offline-Hörprobe und Sprachaufnahme-/Modelladapter weiterhin offen; keine Kompatibilitäts- oder Sicherheitsgarantie. Erst selbst prüfen, dann passende Module bewusst auswählen.
+
+GT-DE-KI-FAEHIGKEIT-3112 · 31.12.2026 · GroTeck Hausmeisterservice / KiBi Spezial · KI-unterstützter Forschungsprototyp.
