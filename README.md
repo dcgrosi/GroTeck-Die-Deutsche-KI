@@ -1,2 +1,25 @@
-# GroTeck-Die-Deutsche-KI
-Die Deutsche KI – dezentral, so zentral. GroTecks Forschungsvision für selbstbestimmte lokale KI, freiwillige Vernetzung und austauschbare Module.
+31.12.2026 · GT-DE-KI-PUBLIC-3112 · Dennis Christian Großer · GroTeck Hausmeisterservice / KiBi Spezial · öffentlich
+
+# Die Deutsche KI
+
+![Die Deutsche KI – dezentral, so zentral. Kölner Dom, Brandenburger Tor und Berliner Fernsehturm als stilisierte Motive.](Die-Deutsche-KI.png)
+
+**Dezentral, so zentral.**
+
+Ich möchte eine KI, die dem Menschen Freiraum gibt: eigene Daten, eigene Entscheidungen, freiwillige Verbindungen und austauschbare Module.
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
+
+## Einstieg
+
+- [Meine Vorstellung von einer Deutschen KI](VISION.md): lokale Knoten, freiwilliger Austausch, Modulbaukasten, sichere Übergaben und Updates.
+- [DenKi-App](https://github.com/dcgrosi/Denki-App) · [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe) · [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden): öffentlich dokumentierte verwandte Projekte, keine automatische Kopplung.
+- Leitfrage: **Wie weit komme ich mit Reden?**
+
+**Prüfstatus:** Forschungs- und Entwicklungsentwurf, kein amtliches Projekt und keine produktiv freigegebene Gesamtinfrastruktur. Grafik: stilisierte Konzeptillustration, ortsfremde bzw. nicht eindeutig zuordenbare Hintergrundgebäude aus der öffentlichen Fassung entfernt; kein reales gemeinsames Stadtpanorama.
+
+## Rückweg
+
+[Öffentliches Projektregister](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Forschender](https://orcid.org/0009-0001-0727-9505)
+
+31.12.2026 · GT-DE-KI-PUBLIC-3112 · Dennis Christian Großer · GroTeck Hausmeisterservice / KiBi Spezial · öffentlich · Forschungsentwurf
