@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"><title>GroTeck · Mein Fähigkeitskompass</title><style>
+:root{color-scheme:dark;--blue:#85ceff;--orange:#ff8c43}*{box-sizing:border-box}body{margin:0;background:#060b14;color:#eef5ff;font:16px/1.5 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:20px}section{border:1px solid #31495f;background:#111d2d;border-radius:14px;margin:16px 0;padding:16px}h1,h2{color:var(--blue)}h1{font-size:clamp(1.7rem,5vw,2.4rem)}h2{font-size:1.2rem}label{display:block;font-weight:650;margin:12px 0 4px}select,button{font:inherit;padding:12px;border-radius:8px}select{width:100%;background:#070e19;color:#eef5ff;border:1px solid #47627b}button{background:var(--orange);color:#14100d;border:0;font-weight:700;margin:12px 8px 0 0}button:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}p{overflow-wrap:anywhere}footer{color:#a9bdd3;font-size:.9rem}.notice{border-left:3px solid var(--orange);padding-left:12px}
+</style></head><body><main><header><p>GroTeck · Die Deutsche KI · Gerätevoraussetzungen</p><h1>Was kann mein Gerät?</h1><p>Jeder Mensch und jedes Gerät startet woanders. Wähle nur, was du weißt. Unbekannt ist erlaubt. Dieses lokale Blatt verschickt und speichert keine Angaben.</p></header>
+<section><h2>1. Mein Gerät</h2><label for="geraet">Betriebssystem</label><select id="geraet"><option value="unbekannt">Weiß ich nicht</option><option value="android">Android</option><option value="ios">iOS / iPadOS</option><option value="pc">Windows / Linux / macOS</option><option value="sonstiges">Anderes</option></select>
+<label for="ram">Echter Arbeitsspeicher (RAM, ohne virtuellen Zusatzspeicher)</label><select id="ram"><option value="unbekannt">Weiß ich nicht</option><option value="unter4">Unter 4 GB</option><option value="4bis7">4 bis unter 8 GB</option><option value="ab8">8 GB oder mehr</option></select>
+<label for="platz">Freier Gerätespeicher</label><select id="platz"><option value="unbekannt">Weiß ich nicht</option><option value="unter1">Unter 1 GB</option><option value="1bis3">1 bis unter 4 GB</option><option value="ab4">4 GB oder mehr</option></select>
+<label for="offline">Ist das Internet für diese Probe ausgeschaltet?</label><select id="offline"><option value="unbekannt">Nicht geprüft</option><option value="ja">Ja</option><option value="nein">Nein</option></select></section>
+<section><h2>2. Freiwillige Sprachprobe</h2><p>Nur auf ausdrücklichen Klick wird ein fest vorgegebener Satz vorgelesen, wenn der Browser eine deutsche Stimme als lokal meldet. Kein Mikrofon, keine Sprachaufnahme, kein fremder Dienst vorgesehen. Die Offline-Hörprobe ist deine Gegenkontrolle.</p><button id="sprechprobe">Deutsche Stimme prüfen</button><button id="stop">Stoppen</button><p id="sprechstatus" aria-live="polite"></p><label for="stimme">Hast du eine Stimme mit ausgeschaltetem Internet gehört?</label><select id="stimme"><option value="unbekannt">Noch nicht getestet</option><option value="ja">Ja</option><option value="nein">Nein</option></select></section>
+<section><h2>3. Kleinster sinnvoller Start</h2><p class="notice">Die Auswahl ist eine konservative Orientierung, kein Leistungsbenchmark, kein RAM-Messprogramm und keine Kompatibilitätsgarantie. Dein Gerät, Modell und Laufzeit müssen tatsächlich getestet werden.</p><button id="pruefen">Voraussetzungen abgleichen</button><div id="ergebnis" aria-live="polite"></div></section>
+<footer>GT-DE-KI-FAEHIGKEIT-3112 · 31.12.2026 · GroTeck Hausmeisterservice / KiBi Spezial · ORCID 0009-0001-0727-9505 · Forschungsprototyp, KI-unterstützt. Können und Dürfen getrennt. Keine automatische Kopplung.</footer></main><script>
+"use strict";
+const $=id=>document.getElementById(id);
+function plan(p){
+ const allowed={geraet:["unbekannt","android","ios","pc","sonstiges"],ram:["unbekannt","unter4","4bis7","ab8"],platz:["unbekannt","unter1","1bis3","ab4"],offline:["unbekannt","ja","nein"],stimme:["unbekannt","ja","nein"]};
+ for(const k of Object.keys(allowed))if(!allowed[k].includes(p[k]))throw Error("Ungültige Auswahl: "+k);
+ if(typeof p.browser!=="boolean")throw Error("Browserprüfung fehlt");
+ let basis=p.browser?"KANDIDAT: lokaler Text-/Zettelknoten; auf diesem Gerät öffnen und Export/Import prüfen.":"LÜCKE: benötigte Browserfunktionen fehlen; anderer Browser oder Geräteadapter nötig.";
+ let sprache=p.stimme==="ja"?"KANDIDAT: lokale Sprachausgabe bei erfolgreicher Offline-Hörprobe.":p.stimme==="nein"?"TEXTWEG: keine bestätigte lokale Stimme.":"LÜCKE: lokale Sprachausgabe noch nicht geprüft.";
+ let modell;
+ if(p.ram==="unbekannt"||p.platz==="unbekannt")modell="LÜCKE: echter Arbeitsspeicher und freier Gerätespeicher fehlen; zunächst nur Zettelknoten prüfen.";
+ else if(p.ram==="unter4"||p.platz==="unter1")modell="TEXTWEG: zuerst schlanke Module, kein lokales Sprachmodell empfehlen.";
+ else if(p.ram==="4bis7")modell="PRÜFKANDIDAT: kleines quantisiertes Sprachmodell (z. B. unter etwa einer Milliarde Parameter), nur nach Modell-/Laufzeitprüfung.";
+ else modell="PRÜFKANDIDAT: kleines Sprachmodell, ggf. größerer Kandidat nach Prüfung von Laufzeit, Speicherbedarf und Gerät.";
+ if(p.platz==="1bis3"&&!modell.startsWith("TEXTWEG")&&!modell.startsWith("LÜCKE"))modell+=" Freien Platz besonders beachten.";
+ let geraet=p.geraet==="android"?"Android: lokale Sprachaufnahme ist ein eigener nativer Adapter; kein Mikrofonzugriff in diesem Blatt.":p.geraet==="pc"?"PC: vorhandene lokale Spracheingabe oder freigegebenen Adapter gesondert prüfen.":p.geraet==="ios"?"iOS: eigener Geräteadapter und unterstützte Offline-Modelle erforderlich.":"Geräteadapter für das konkrete Betriebssystem prüfen.";
+ let netz=p.offline==="ja"?"Eigene Angabe: Internet war ausgeschaltet. Kein technischer Gesamtbeweis.": "OFFEN: Flugmodus einschalten und denselben Versuch wiederholen.";
+ return {basis,sprache,modell,geraet,netz,freigabe:"Kein Modell automatisch laden, installieren, starten oder übertragen. Erst Voraussetzungen und ausdrückliche Freigabe prüfen."};
+}
+function lokaleStimmen(s){return s&&typeof s.getVoices==="function"?s.getVoices().filter(v=>v.localService===true&&typeof v.lang==="string"&&/^de(?:-|$)/i.test(v.lang)):[];}
+function browserKann(){return typeof Blob==="function"&&typeof URL.createObjectURL==="function"&&typeof TextEncoder==="function"&&typeof crypto!=="undefined"&&typeof crypto.getRandomValues==="function";}
+function lesen(){return {geraet:$("geraet").value,ram:$("ram").value,platz:$("platz").value,offline:$("offline").value,stimme:$("stimme").value,browser:browserKann()};}
+function zeigen(){const p=plan(lesen()),out=$("ergebnis");out.replaceChildren();for(const [k,v] of Object.entries(p)){const a=document.createElement("p");const b=document.createElement("strong");b.textContent=k+": ";a.append(b,document.createTextNode(v));out.append(a);}}
+function sprechen(){
+ const s=typeof speechSynthesis!=="undefined"?speechSynthesis:null;
+ const v=lokaleStimmen(s);
+ if(!v.length||typeof SpeechSynthesisUtterance!=="function"){$("sprechstatus").textContent="LÜCKE: keine als lokal gemeldete deutsche Stimme. Nichts gesendet oder gestartet.";return;}
+ const u=new SpeechSynthesisUtterance("Hallo. Dies ist die lokale Sprachprobe von GroTeck. Hast du mich auch ohne Internet gehört?");
+ u.voice=v[0];u.lang=v[0].lang;
+ u.onend=()=>{$("sprechstatus").textContent="Wiedergabe beendet. Nur du kannst bestätigen, ob sie hörbar und offline war.";};
+ u.onerror=()=>{$("sprechstatus").textContent="Sprachausgabe fehlgeschlagen. Textweg bleibt verfügbar.";};
+ $("sprechstatus").textContent="Lokale Stimme laut Browser ausgewählt; Hörprobe läuft.";
+ try{s.speak(u);}catch(e){$("sprechstatus").textContent="Sprachausgabe fehlgeschlagen. Textweg bleibt verfügbar.";}
+}
+$("pruefen").addEventListener("click",zeigen);
+$("sprechprobe").addEventListener("click",sprechen);
+$("stop").addEventListener("click",()=>{if(typeof speechSynthesis!=="undefined")speechSynthesis.cancel();$("sprechstatus").textContent="Sprachausgabe gestoppt.";});
+</script></body></html>
