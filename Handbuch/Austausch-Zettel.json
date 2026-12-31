@@ -1,0 +1,54 @@
+{
+  "format": "GT-DE-KI-ZETTEL-1",
+  "zettel": [
+    {
+      "id": "N-31122026193025000000000000000001",
+      "titel": "Eigener Knoten / Bedarf",
+      "inhalt": "31.12.2026\tEigener Knoten / Bedarf\tNavi\tDeutsche KI\tGT-DIY-Z1\nGesucht: konkrete Aufgabe. Gegeben: eigenes Gerät und berechtigte Ablage. Nur bei Bedarf passenden Zettel importieren. Der lokale Knoten arbeitet per Stichwort, nicht als trainierte KI. Sicherung vor Schließen manuell; JSON ist nicht verschlüsselt.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z1",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Lokal/README.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000002",
+      "titel": "Konto und E-Mail / Rollen",
+      "inhalt": "31.12.2026\tKonto und E-Mail / Rollen\tNavi\tDeutsche KI\tGT-DIY-Z2\nPersönliches und Firmenkonto getrennt. Eigene Kennung, Rollen, Postfach, Rechte und Empfänger privat festlegen. Gleiche Person ≠ gleiche Kontorechte. Keine private E-Mail-Adresse oder Zugangsdaten mit öffentlichen Zetteln weitergeben. Bei fehlendem Zugriff LÜCKE.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z2",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000003",
+      "titel": "Anbieterwechsel / Handbuch",
+      "inhalt": "31.12.2026\tAnbieterwechsel / Handbuch\tNavi\tDeutsche KI\tGT-DIY-Z3\nMistral, OpenAI oder andere KI: dasselbe ausgewählte Handbuch, Zettel, Quelle und Rückweg. Connector nur sofern im eigenen Konto berechtigt, sonst Text/JSON manuell. Kein automatischer Versand, kein Sperrenumgehen, kein neuer Anbieterzwang.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z3",
+      "quelle": "https://docs.mistral.ai/vibe/work/web/connectors",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000004",
+      "titel": "Post und Quittung",
+      "inhalt": "31.12.2026\tPost und Quittung\tNavi\tDeutsche KI\tGT-DIY-Z4\nEine Sendung pro ausdrücklichem Auftrag: Kennung, Quelle, Zielrolle, Inhalt, Datum und Rückweg. B rechnet die Testkarte 2+3=5 nach und liefert eine getrennte Quittung; A prüft gegen sein Original. Empfang ist keine Annahme. Neue Anfrage erst bei Abruf bearbeiten; keine automatische Antwort.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z4",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000005",
+      "titel": "Prüfung und Schutz",
+      "inhalt": "31.12.2026\tPrüfung und Schutz\tNavi\tDeutsche KI\tGT-DIY-Z5\nKopf/Fuß fünf Felder; Originale erhalten. Erhaltung, Vollständigkeit, Zulässigkeit, Eindeutigkeit, Sinnhaftigkeit. Prüfsumme nur Inhaltsvergleich mit vertrauenswürdigem Soll, keine Identitätszertifizierung. Für vertraulich: etablierte geprüfte Verschlüsselung und Signatur; lokaler Knoten implementiert sie noch nicht.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z5",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000006",
+      "titel": "Mitmachen und eigene Projekte",
+      "inhalt": "31.12.2026\tMitmachen und eigene Projekte\tNavi\tDeutsche KI\tGT-DIY-Z6\nFinde öffentliches Projekt in der Projektübersicht. Frage/Fehler mit reproduzierbarem Beispiel als Issue, keine privaten Angaben. Lizenz prüfen, eigener Fork, Urheber erhalten, getesteten Patch nach Freigabe anbieten. Kein fremdes Original überschreiben, keine automatische Teilnahme.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z6",
+      "quelle": "https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026193025000000000000000007",
+      "titel": "Lernrückweg und Handbuch",
+      "inhalt": "31.12.2026\tLernrückweg und Handbuch\tNavi\tDeutsche KI\tGT-DIY-Z7\nNur im aktiv bearbeiteten Bereich Handbuch ergänzen: Herkunft, Ergebnis, Prüfstand, Grenze, Rückweg und KI-/Menschenbeitrag. Gleiche Aussagen verlinken statt kopieren. Nur bedarfsgerecht ausgewählte freigegebene Zettel mitgeben. Bei fehlendem Beleg LÜCKE.\n31.12.2026\tAnleitung; Praxisprüfung offen\tNavi\tDeutsche KI\tGT-DIY-Z7",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/README.md",
+      "status": "Eigene Notiz – ungeprüft"
+    }
+  ]
+}
