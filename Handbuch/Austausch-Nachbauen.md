@@ -57,7 +57,7 @@ Neuen Handbuchordner nur im tatsächlich bearbeiteten Bereich anlegen, vorhanden
 
 Prüfstatus: Bauanleitung und Kartenformat dokumentiert, offline Knoten im früheren Prüfstand 18/18 lokale Modulprüfungen. Neu bereitgestellte Austauschzettel auf Schema, eindeutige Kennungen und Feldgrenzen geprüft; echter geräteübergreifender Mail-/Knoten-/Krypto-Verbund und produktive Automatisierung nicht nachgewiesen oder beauftragt. Lizenzen und Anbieterzugänge im konkreten Fall prüfen. Keine Verpflichtung zur Nutzung bestimmter Programme oder Konten.
 
-[Handbuch](README.md) · [Importzettel](Austausch-Zettel.json) · [lokaler Knoten](../Lokal/README.md) · [Vision](../VISION.md).
+[Alternative Lernwege mit Videos und Märchen](Lernwege.md) · [Handbuch](README.md) · [Importzettel](Austausch-Zettel.json) · [lokaler Knoten](../Lokal/README.md) · [Vision](../VISION.md).
 
 Dennis Christian Großer · ORCID iD [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
