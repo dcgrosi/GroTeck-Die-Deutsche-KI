@@ -18,6 +18,11 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 
 **Prüfstatus:** Forschungs- und Entwicklungsentwurf, kein amtliches Projekt und keine produktiv freigegebene Gesamtinfrastruktur. Grafik: stilisierte Konzeptillustration, ortsfremde bzw. nicht eindeutig zuordenbare Hintergrundgebäude aus der öffentlichen Fassung entfernt; kein reales gemeinsames Stadtpanorama.
 
+## Lokal ausprobieren
+
+- [Mein lokaler Knoten – herunterladen und öffnen](Lokal/README.md): erste Wissens- und Zettelkasten-Testfassung, ohne Server oder Konto.
+- [Prüfskript](Lokal/test_offline.mjs): 18/18 Modulprüfungen in simulierter DOM-Umgebung; echter Gerätetest ausstehend. Noch kein trainiertes Sprachmodell.
+
 ## Rückweg
 
 [Öffentliches Projektregister](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Forschender](https://orcid.org/0009-0001-0727-9505)
