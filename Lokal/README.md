@@ -16,6 +16,10 @@
 
 Der echte Chromium-Gerätetest war in der Prüfumgebung nicht ausführbar (Browser-Binary fehlt). Handy-, Browser- und Gerätekompatibilität, verschlüsselte Speicherung, echte Übertragungen und unabhängige Sicherheitsprüfung bleiben offen. Keine KI-Sprachmodellgewichte, kein neuronales Training und keine produktive KI-Gesamtinfrastruktur in dieser Stufe. Die [Android-Entwicklung Denki-App / Luna](https://github.com/dcgrosi/Denki-App/tree/fb2f97dbdecc1264b094b9828f05f5637da3731a/android) besteht separat.
 
+## Optionale Austauschzettel
+
+[Eigenen Knoten und Kontenaustausch nachbauen](../Handbuch/Austausch-Nachbauen.md) · [Austausch-Zettel.json](../Handbuch/Austausch-Zettel.json). Nur bei Bedarf herunterladen, Vorschau lesen und bewusst annehmen. Sie enthalten keine persönlichen E-Mail-Adressen oder Zugangsdaten; der lokale Knoten bleibt offline und arbeitet ohne automatische Kopplung.
+
 ## Weitere Module
 
 Bedarf ermitteln, vorhandenen freigegebenen Baustein vergleichen, Herkunft und Schnittstellen prüfen, isolierte Gegenprobe ausführen, Freigabe und Rückweg dokumentieren. Private Originale oder persönliche Zettel gelangen nicht in dieses öffentliche Repository. Der nächste Baustein ist ein optionaler lokaler Modelladapter, erst nach Geräte- und Datenschutzprüfung. Mitwirken: Fragen, reproduzierbare Fehler und Vorschläge über GitHub Issues; eine verbindliche Lizenz für weitere Code-Nutzung ist noch festzulegen.
