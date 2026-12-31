@@ -12,4 +12,6 @@ Das Handbuch wächst dort, wo jemand tatsächlich arbeitet. Neue Seiten nur bei 
 
 - [Alternative Lernwege: Text, YouTube, Märchen und eigene Praxis](Lernwege.md) – je nach Lernbedarf, nur vorhandene öffentliche Quellen.
 
+- [Öffentlicher Mitmach- und Übergabepunkt](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/issues/1) – freiwillige Rückmeldungen, eigene Gegenproben und Fragen; keine automatische Verarbeitung.
+
 [Zur Deutschen KI](../README.md) · [Vision](../VISION.md)
