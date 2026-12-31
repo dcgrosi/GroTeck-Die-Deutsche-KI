@@ -1,0 +1,25 @@
+31.12.2026 · GT-DE-KI-LOKAL-3112 · Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · öffentlich
+
+# Mein lokaler Knoten – erste Entwicklungsstufe
+
+**[index.html herunterladen](index.html)** (GitHub: Datei öffnen, dann „Download raw file“). Lokal auf dem Gerät im Browser öffnen; Internet, Anmeldung, API-Schlüssel und Installation eines Servers sind für den Prototyp nicht nötig. Das Öffnen externer Quellenlinks ist freiwillig und benötigt Internet.
+
+- Acht Startzettel aus der [öffentlichen Vision](../VISION.md), mit festgeschriebener Originalquelle und Kennung.
+- Stichwortsuche; ohne passenden Zettel wird eine Lücke gemeldet.
+- Eigene Zettel (Titel, Inhalt, Herkunft) im lokalen Arbeitsspeicher; ausdrücklich ungeprüft.
+- Einen Zettel oder eine private Sicherung bewusst als JSON herunterladen; empfangene Datei erst ansehen, dann selbst annehmen. Wiederholung ohne Duplikat; Konflikt statt Überschreiben.
+- Vor dem Schließen sichern; JSON ist unverschlüsselt, private Sicherungen nicht ohne Prüfung weitergeben. Diese Fassung speichert nicht automatisch.
+
+## Prüfstand
+
+18/18 Modulprüfungen in einer simulierten DOM-Umgebung mit Node 24. Zwei getrennte Instanzen, Suche, Lücke, Pflichtfelder, Einzelübergabe, Vorschau, Annahme, Wiederholung, Konflikte, Statusgrenzen und statischer Netz-/Textausgabecheck. Reproduzierbar mit `node test_offline.mjs`. HTML-SHA-256: `0f510f5e0aafad185f3efb68787e4c3631999f3849493d042499510a62c22355`.
+
+Der echte Chromium-Gerätetest war in der Prüfumgebung nicht ausführbar (Browser-Binary fehlt). Handy-, Browser- und Gerätekompatibilität, verschlüsselte Speicherung, echte Übertragungen und unabhängige Sicherheitsprüfung bleiben offen. Keine KI-Sprachmodellgewichte, kein neuronales Training und keine produktive KI-Gesamtinfrastruktur in dieser Stufe. Die [Android-Entwicklung Denki-App / Luna](https://github.com/dcgrosi/Denki-App/tree/fb2f97dbdecc1264b094b9828f05f5637da3731a/android) besteht separat.
+
+## Weitere Module
+
+Bedarf ermitteln, vorhandenen freigegebenen Baustein vergleichen, Herkunft und Schnittstellen prüfen, isolierte Gegenprobe ausführen, Freigabe und Rückweg dokumentieren. Private Originale oder persönliche Zettel gelangen nicht in dieses öffentliche Repository. Der nächste Baustein ist ein optionaler lokaler Modelladapter, erst nach Geräte- und Datenschutzprüfung. Mitwirken: Fragen, reproduzierbare Fehler und Vorschläge über GitHub Issues; eine verbindliche Lizenz für weitere Code-Nutzung ist noch festzulegen.
+
+[Projektübersicht](../README.md) · [Vision](../VISION.md) · [Prüfskript](test_offline.mjs)
+
+31.12.2026 · GT-DE-KI-LOKAL-3112 · prototypischer Wissensknoten · kein Produktivnachweis
