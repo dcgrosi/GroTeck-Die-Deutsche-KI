@@ -74,3 +74,13 @@ Prüfstatus: Bauanleitung und Kartenformat dokumentiert, offline Knoten im früh
 Dennis Christian Großer · ORCID iD [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
 31.12.2026	Öffentliche Nachbauhilfe; Datenformat geprüft, produktiver Austausch offen	Navi (KI-Unterstützung)	GroTeck – Die Deutsche KI	GT-DIY-KNOTEN-AUSTAUSCH-3112
+
+
+31.12.2026	Prüfgrenze für den Wissensaustausch	Dennis Christian Großer / Navi (KI-Unterstützung)	GroTeck – Die Deutsche KI	GT-DIY-PRUEFGRENZE-3112
+
+## Nachtrag: Prüfe exakt das, was geprüft werden soll
+
+Dateiprüfsumme und Prüfsumme eines enthaltenen Zettelkörpers getrennt benennen. Für einen Textkörper vorher bytegenau festlegen: UTF-8, Zeilenumbrüche (z. B. LF), Anfang und Ende, ob Trennlinien und letzter Zeilenumbruch dazugehört; nach Möglichkeit die Byteanzahl mitgeben. Hash-Abweichung führt zunächst zu STOPP und Klärung, nicht zum eigenmächtigen Ändern des Originals oder zu einer automatischen Freigabe. Ein passender Hash bestätigt die Identität dieser Bytes, keine Urheberschaft oder fachliche Wahrheit. Empfang, fachliche Eigenprüfung, Annahme und Aktivierung bleiben getrennt. Auch eine nicht erfolgreiche Widerlegung beweist nur, dass der konkrete Gegenversuch die Behauptung nicht gebrochen hat.
+
+Dennis Christian Großer · ORCID [0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+31.12.2026	Öffentliche Prüfregel; keine private Nutzlast übernommen	Navi (KI-Unterstützung)	GroTeck – Die Deutsche KI	GT-DIY-PRUEFGRENZE-3112
