@@ -1,0 +1,54 @@
+{
+  "format": "GT-DE-KI-ZETTEL-1",
+  "zettel": [
+    {
+      "id": "N-31122026190410400000000000000001",
+      "titel": "Original / Bedarf",
+      "inhalt": "Z1 · Original: provenbugs #104. Gesucht: sporadische Tests korrekt einordnen; Gegeben: identischer Test und Code. Nur review; Benchmark unverändert. / Goal: intermittent tests must remain visible, not conclusive. Inspect cli.py _look, sandbox.Result and output.py. Record commit; keep benchmark unchanged.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/issues/104",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000002",
+      "titel": "Prüfmodul / repeat",
+      "inhalt": "Z2 · Auch nach erstem Pass zweiter unabhängiger Lauf. Widerspruch sofort stoppen, sonst dritter. Timeout sofort stoppen. Invalid und Sandbox-Limit separat. / Run twice even after pass, stop at disagreement, otherwise third. Stop on first timeout; invalid/limit separate.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/issues/104#issuecomment-8227139928",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000003",
+      "titel": "Timeout / Gegenprobe",
+      "inhalt": "Z3 · P,A oder A,P → inkonsistent nach 2; P,P,A → nach 3; A,A,A beobachtet dreimal fehlgeschlagen; P,P,P dreimal bestanden, keine Stabilitätsgarantie. T sofort stoppen. I/L nicht beweiskräftig. / P=pass A=assert C=crash T=timeout I=invalid L=limit. Test fake sequences; never count inconclusive as proven.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/blob/main/src/provenbugs/sandbox.py",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000004",
+      "titel": "Ausgabe / output",
+      "inhalt": "Z4 · Vor Pass-Verbergen und Duplikatfilter prüfen. Inkonsistent mit tatsächlichen Zählwerten in Text, JSON, SARIF, GitHub sichtbar, nicht in proves. Exit 1 für sichtbare Befunde; bei nicht geprüften Dateien bestehende 2. / Include mixed findings and actual counts, not as proven. Keep baseline and sandbox logic.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/blob/main/src/provenbugs/output.py",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000005",
+      "titel": "Aufwand / test timing",
+      "inhalt": "Z5 · Dieselbe öffentliche 60er-Reihe, deterministisches Replay: 47 statt 60 Aufrufe, alle 16 gemischten Dreiergruppen sichtbar; 3 alle Pass und 1 alle Fail. Keine reale Zeitmessung. / Count only, not wall-clock. Measure a fixed test set with monotonic clock in the same environment.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/issues/104#issuecomment-8204507184",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000006",
+      "titel": "Lücke / alternatives",
+      "inhalt": "Z6 · Ohne Plugin: diesen Zettel lesen oder als Text weitergeben. Ohne berechtigten Zugriff: nur öffentliche Quelle/Testdaten. Ohne Sandbox: Datenprobe, echter Lauf offen. Fehlenden Zettel erfragen, nicht erfinden. / Read text or ask your own AI, use authorized sources, report missing execution honestly.",
+      "quelle": "https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Provenbugs-Pruefer.md",
+      "status": "Eigene Notiz – ungeprüft"
+    },
+    {
+      "id": "N-31122026190410400000000000000007",
+      "titel": "Rückweg / return path",
+      "inhalt": "Z7 · Kennung, Quelle, Entscheidung, Soll, Ist, Prüfstand, offene Grenze, Rückweg festhalten. Eigener Fork: MIT-Urheber/Lizenz erhalten; kein fremdes Original überschreiben. Freigabe vor PR. / Record evidence and limits, keep attribution, offer tested changes via contribution workflow after approval.",
+      "quelle": "https://github.com/Reeju2019/provenbugs/blob/main/CONTRIBUTING.md",
+      "status": "Eigene Notiz – ungeprüft"
+    }
+  ]
+}
