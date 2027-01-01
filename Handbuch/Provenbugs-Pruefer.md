@@ -53,3 +53,9 @@ Keep source, observed outcomes, scope, limitation and next step. Work in a permi
 
 ## Status / Stand
 Source files read 31.12.2026; deterministic replay and packet schema/limits checked. No production modification, no full new sandbox integration or real timing comparison in this guide. Earlier sample and maintainer feedback are public inputs. New contributions may use the described approach; the original project remains Reeju Bhattacherji's work.
+
+## Nachtrag / Update · 01.01.2027
+
+Der Entwurf ist inzwischen als [PR #126](https://github.com/Reeju2019/provenbugs/pull/126) eingereicht (offen, nicht als angenommen oder neu CI-geprüft zu verstehen). Die [reproduzierbare lokale Laufzeit-Gegenprobe](Provenbugs-Timing/README.md) enthält das Originalskript, die unveränderten historischen Messwerte und die genaue öffentliche Quelle. Die früheren Z5-Angaben bleiben die reine Zählprobe; die tatsächliche Messung ist ein eigener, späterer Nachweis. In diesem PR beendet ein erstes Timeout die Prüfung als Timeout; ein Timeout nach einem vorherigen Nicht-Timeout beendet sie als inkonsistent, mit beobachteten Ergebniszahlen.
+
+The proposal has now been submitted as [PR #126](https://github.com/Reeju2019/provenbugs/pull/126) (open, not accepted or newly CI-verified). The [reproducible local timing replay](Provenbugs-Timing/README.md) contains the original script, unchanged historical timing output and exact public source. The earlier Z5 claims are counts only; actual timing is separate later evidence. In this PR an initial timeout ends the check as a timeout; a timeout after a prior non-timeout ends it as inconsistent, with the observed outcome counts. AI assistance by Navi.

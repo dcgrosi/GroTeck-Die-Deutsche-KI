@@ -1,0 +1,5 @@
+{"python": "3.12.16", "system": "Linux-6.18.64-x86_64-with-glibc2.41"}
+{"policy": "one", "seconds": 31.877, "calls": 20, "mixed": 0}
+{"policy": "retry_failures", "seconds": 71.551, "calls": 38, "mixed": 8}
+{"policy": "three", "seconds": 135.052, "calls": 60, "mixed": 16}
+{"policy": "new", "seconds": 69.522, "calls": 47, "mixed": 16}
