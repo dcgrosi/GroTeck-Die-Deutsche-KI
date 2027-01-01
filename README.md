@@ -40,3 +40,12 @@ Private Entwicklung, Prüfung und ausdrückliche Freigabe gehen der öffentliche
 [Öffentliches Projektregister](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Forschender](https://orcid.org/0009-0001-0727-9505)
 
 31.12.2026 · GT-DE-KI-PUBLIC-3112 · Dennis Christian Großer · GroTeck Hausmeisterservice / KiBi Spezial · öffentlich · Forschungsentwurf
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Beitrag:** Dennis Christian Großers [Vision](VISION.md) einer freiwillig vernetzten, lokal nutzbaren modularen KI; öffentliche Testfassung und Handbuch mit KI-Unterstützung, keine amtliche oder produktiv freigegebene Gesamtinfrastruktur.
+- **Fremder Anwendungsfall:** [Reeju2019/provenbugs, Issue #104](https://github.com/Reeju2019/provenbugs/issues/104) ist die konkrete externe Prüffrage. Das Originalprojekt und seine Autorinnen und Autoren bleiben Urheber ihrer Arbeit; der eigene GroTeck-Beitrag ist der nachvollziehbar getrennte [Prüfbaustein mit Nachbauanleitung](Handbuch/Provenbugs-Pruefer.md), nicht das fremde Programm. [Original-Lizenz MIT](https://github.com/Reeju2019/provenbugs/blob/main/LICENSE).
+- [Quellen- und Austauschhandbuch](Handbuch/Austausch-Nachbauen.md) beschreibt die freiwillige Übernahme. Eigene Zettel und erfahrungsbezogene Beiträge werden getrennt geprüft; keine automatische Kopplung, keine Übernahme fremder Rechte.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
